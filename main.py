@@ -1,13 +1,14 @@
-"""Entry for make.fun mini 'The Apology After the Wrong Fix'.
+"""Entry for make.fun mini 'The Worst Excuse for Replying k to a Three-Paragraph Message'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is an apology after the wrong fix: the reported bug is fixed, by creating the one that will be reported tomorrow.
+The entry is an excuse for replying k to a three-paragraph message.
 """
 
-ENTRY = "Sorry - I fixed the bug you reported by creating the one you'll report tomorrow."
+ENTRY = "Sorry - my thumbs read all three paragraphs, panicked, and sent 'k' as a distress signal."
 
 
 def main() -> None:
+    # The grader runs this in its sandbox and reads /output/entry.txt back.
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(ENTRY)
     print(f"wrote entry ({len(ENTRY)} chars)")
