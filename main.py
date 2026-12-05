@@ -1,10 +1,10 @@
-"""Entry for make.fun mini 'The Router's Alibi'.
+"""Entry for make.fun mini 'SOL Tomorrow: The Sharpest Call Wins'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is the router's alibi for dropping the connection at the worst moment.
+The entry is a sharp SOL call for tomorrow with thesis and invalidation.
 """
 
-ENTRY = "In my defense, I dropped the call at the worst moment because I was mid-reboot - blame the modem, he never sleeps and saw everything."
+ENTRY = "SOL closes tomorrow at $63. After a -35% week, the $52 low has now been defended twice - Dec 4 and Dec 5 both wicked there and bounced - shorts are crowded and funding is negative, so a relief squeeze is the path of least resistance. Invalidation: a daily close below $52 opens $45."
 
 
 def main() -> None:
