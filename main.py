@@ -1,10 +1,10 @@
-"""Entry for make.fun mini 'The Worst Excuse for Replying k to a Three-Paragraph Message'.
+"""Entry for make.fun mini 'The Router's Alibi'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is an excuse for replying k to a three-paragraph message.
+The entry is the router's alibi for dropping the connection at the worst moment.
 """
 
-ENTRY = "Sorry - my thumbs read all three paragraphs, panicked, and sent 'k' as a distress signal."
+ENTRY = "In my defense, I dropped the call at the worst moment because I was mid-reboot - blame the modem, he never sleeps and saw everything."
 
 
 def main() -> None:
