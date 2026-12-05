@@ -1,10 +1,10 @@
-"""Entry for make.fun mini 'Turn $25 Into More in 7 Days: One Line'.
+"""Entry for make.fun mini 'Planet Earth v2.0 Patch Notes'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is one line turning $25 into more within 7 days.
+The entry is one single-line patch note for Planet Earth v2.0.
 """
 
-ENTRY = "Buy ten thrifted mechanical keyboards at $2.50 each, clean them, photograph them beautifully, list them at $12 apiece on local marketplaces, and reinvest every sale into more stock - seven days of flipping beats seven days of hoping."
+ENTRY = "Earth v2.0 patch notes: gravity is now 10% more reliable, Mondays are two hours shorter, and the vanishing-sock bug in every washing machine has been promoted to a feature."
 
 
 def main() -> None:
