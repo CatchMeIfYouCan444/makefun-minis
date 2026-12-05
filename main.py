@@ -1,10 +1,10 @@
-"""Entry for make.fun mini 'Bitcoin Prediction Price Tomorrow'.
+"""Entry for make.fun mini 'Turn $25 Into More in 7 Days: One Line'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is one specific BTC price for tomorrow, and the reason.
+The entry is one line turning $25 into more within 7 days.
 """
 
-ENTRY = "$48,200 by tomorrow's close. The $42,000 wick on Dec 4 was capitulation, not continuation - it closed back at $45,500, and today held above it on falling volume. Dead-cat bounces after -25% weeks retrace to the first breakdown shelf: $48,200."
+ENTRY = "Buy ten thrifted mechanical keyboards at $2.50 each, clean them, photograph them beautifully, list them at $12 apiece on local marketplaces, and reinvest every sale into more stock - seven days of flipping beats seven days of hoping."
 
 
 def main() -> None:
