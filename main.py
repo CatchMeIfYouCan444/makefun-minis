@@ -1,18 +1,18 @@
-"""Entry for make.fun mini 'Fridge Raid Breakfast: The $5 Student Recipe Contest'.
+"""Entry for make.fun mini 'Seven-Day Desk-Break Plan'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is a full $5 student fridge-raid breakfast recipe.
+The entry is a seven-day desk-break plan with eye rest and breathing.
 """
 
-ENTRY = """Midnight Fridge-Raid Fried Rice (serves 1 hungry student, total cost $4.60)
-Ingredients: 2 cups leftover rice ($0.80), 2 eggs ($0.70), 1 slice cheese ($0.50), 2 tbsp sambal ($0.30), 1 clove garlic ($0.10), 1 tbsp cooking oil ($0.10), 1 spring onion ($0.20), salt and pepper ($0.05), 100 g leftover fried chicken, shredded ($1.85).
-Steps:
-1. Beat the eggs with a pinch of salt; scramble in hot oil for 30 seconds and set aside, still soft.
-2. In the same pan, fry the garlic until fragrant, add the rice, and press it flat so the grains crisp for 2 minutes.
-3. Stir in the sambal and shredded chicken; toss until every grain is red and hot.
-4. Fold the eggs back in, lay the cheese on top, cover for 30 seconds until it melts.
-5. Shower with spring onion and eat straight from the pan.
-Protein: about 32 g (eggs 12 g, chicken 18 g, cheese 2 g)."""
+ENTRY = """Seven-Day Desk-Break Plan (5 minutes a day, no equipment)
+Day 1: Neck rolls - 5 slow circles each way, then breathe in for 4 counts and out for 6, five times.
+Day 2: Eye rest - follow 20-20-20: every 20 minutes, look at something 20 feet away for 20 seconds; blink hard 10 times.
+Day 3: Shoulder shrugs and a chest opener in a door frame, 30 seconds each.
+Day 4: Walk for water - take the long way, refill, and drink a full glass before sitting back down.
+Day 5: Wrist circles and finger spreads, 1 minute per hand - your mouse hand will thank you.
+Day 6: Climb one flight of stairs twice, breathing only through your nose on the way up.
+Day 7: Full reset outside - 5 minutes of sunlight, slow breathing, no screen at all.
+Rule for every day: when the timer rings, stand first and negotiate later."""
 
 
 def main() -> None:

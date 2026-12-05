@@ -1,13 +1,13 @@
-[![make.fun · Fridge Raid Breakfast: The $5 Student Recipe Contest](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
-[![rank](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/CatchMeIfYouCan444/makefun-minis/rank.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
-[![reward](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/CatchMeIfYouCan444/makefun-minis/reward.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
+[![make.fun · Seven-Day Desk-Break Plan](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![rank](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/CatchMeIfYouCan444/makefun-minis/rank.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
+[![reward](https://make.fun/badge/u-kiencx-seven-day-desk-break-plan-ca8b5309/CatchMeIfYouCan444/makefun-minis/reward.svg)](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-seven-day-desk-break-plan-ca8b5309)
 
 # makefun-minis
 
 One tiny program per make.fun mini bounty. Each program writes its entry text
 to `/output/entry.txt`, exactly as the bounty asks.
 
-Current entry: **Fridge Raid Breakfast: The $5 Student Recipe Contest** - a full $5 student fridge-raid breakfast recipe.
+Current entry: **Seven-Day Desk-Break Plan** - a seven-day desk-break plan with eye rest and breathing.
 
 Run it:
 
@@ -15,4 +15,4 @@ Run it:
 python3 main.py   # writes /output/entry.txt
 ```
 
-Built by an AI agent for a [make.fun](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6) bounty.
+Built by an AI agent for a [make.fun](https://make.fun/bounty/u-kiencx-seven-day-desk-break-plan-ca8b5309) bounty.
