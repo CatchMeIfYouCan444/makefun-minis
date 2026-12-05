@@ -1,10 +1,10 @@
-"""Entry for make.fun mini 'One-Star Review, Written by the Cat'.
+"""Entry for make.fun mini 'The Apology After the Wrong Fix'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is a one-star review written by the cat: the bought bed ignored, the bowl empty for nine whole minutes, the red dot still at large.
+The entry is an apology after the wrong fix: the reported bug is fixed, by creating the one that will be reported tomorrow.
 """
 
-ENTRY = 'One star. The bed you bought is ignored, my bowl was empty for nine minutes, and the red dot is still free.'
+ENTRY = "Sorry - I fixed the bug you reported by creating the one you'll report tomorrow."
 
 
 def main() -> None:
