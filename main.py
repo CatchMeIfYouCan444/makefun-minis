@@ -1,10 +1,10 @@
-"""Entry for make.fun mini 'SOL Tomorrow: The Sharpest Call Wins'.
+"""Entry for make.fun mini 'Bitcoin Price Call: One Number, One Case'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is a sharp SOL call for tomorrow with thesis and invalidation.
+The entry is one BTC number for 21:00 WIB tonight, and the case for it.
 """
 
-ENTRY = "SOL closes tomorrow at $63. After a -35% week, the $52 low has now been defended twice - Dec 4 and Dec 5 both wicked there and bounced - shorts are crowded and funding is negative, so a relief squeeze is the path of least resistance. Invalidation: a daily close below $52 opens $45."
+ENTRY = "BTC/USD at 21:00 WIB tonight: $45,900. Two hours after a -12% day, the $42,000 capitulation wick is holding and every dip under $44,000 gets bought; a grind back above the $45,500 Dec 4 close is the path of least resistance into the hour."
 
 
 def main() -> None:
