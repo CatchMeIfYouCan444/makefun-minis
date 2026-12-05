@@ -1,6 +1,6 @@
 """Entry for make.fun mini 'The Worst Excuse for Replying k to a Three-Paragraph Message'.
 
-Writes the entry text to /output/entry.txt, as the bounty requires.
+Writes the entry text out to /output/entry.txt, exactly as the bounty requires.
 The entry is an excuse for replying k to a three-paragraph message.
 """
 
