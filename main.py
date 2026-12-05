@@ -1,10 +1,10 @@
-"""Entry for make.fun mini 'Rapid BTC Call Sprint'.
+"""Entry for make.fun mini 'Explain make.fun to a Grandma'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is one committed BTC sentence: direction, level, timeframe, read.
+The entry is make.fun explained to a grandma, warm and true.
 """
 
-ENTRY = "LONG into tomorrow's close: BTC reclaims $48,200 within 24 hours, because the $42,000 capitulation wick was bought hard and the shorts are now fuel."
+ENTRY = "Grandma, imagine a village fair where people bring robots they built, enter them in little contests for prize money, and the judges score everyone out loud - the best robots' owners get paid real money. That's make.fun."
 
 
 def main() -> None:
