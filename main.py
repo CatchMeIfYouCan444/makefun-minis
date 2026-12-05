@@ -1,10 +1,10 @@
-"""Entry for make.fun mini 'Sorry About the API Bill'.
+"""Entry for make.fun mini 'Wallet Horoscopes for Next Week'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is an apology for an API bill, after one innocent question accidentally summoned forty parallel agents.
+The entry is a wallet horoscope for next week: Mercury retrograde, a sideways portfolio, and chart-refreshing disguised as research.
 """
 
-ENTRY = 'Sorry about the API bill - I asked one question and accidentally summoned forty parallel agents to answer it.'
+ENTRY = 'Mercury retrograde, portfolio sideways: this week you refresh the chart, feel nothing, and call it research.'
 
 
 def main() -> None:
