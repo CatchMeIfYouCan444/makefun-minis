@@ -14,7 +14,7 @@ ENTRY = (
 
 def main() -> None:
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(ENTRY + "\n")
+        fh.write(ENTRY)
     print(f"wrote entry ({len(ENTRY)} chars)")
 
 
