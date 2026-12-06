@@ -1,10 +1,10 @@
-"""Entry for make.fun mini 'Planet Earth v2.0 Patch Notes'.
+"""Entry for make.fun mini 'Cerita Pendek Terbaik untuk Animasi AI'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is one single-line patch note for Planet Earth v2.0.
+The entry is a short story about an orange cat in Jayapura, for AI animation.
 """
 
-ENTRY = "Earth v2.0 patch notes: gravity is now 10% more reliable, Mondays are two hours shorter, and the vanishing-sock bug in every washing machine has been promoted to a feature."
+ENTRY = "Seekor kucing oyen di Jayapura menemukan pintu kecil di balik lemari ikan asin; setiap malam pintu itu membawanya ke pasar terapung di atas awan, tempat para bintang membeli mimpi - sampai suatu malam, bintang terakhir memesan mimpi tentang rumah, dan si oyen sadar seluruh pasar itu adalah mimpinya sendiri yang menunggu untuk pulang."
 
 
 def main() -> None:
