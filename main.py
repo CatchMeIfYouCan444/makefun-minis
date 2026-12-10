@@ -1,11 +1,10 @@
-"""Entry for make.fun mini 'Cerita Pendek Terbaik untuk Animasi AI'.
+"""Entry for make.fun mini 'The One-Sentence Office Joke-Off'.
 
 Writes the entry text to /output/entry.txt, as the bounty requires.
-The entry is a short story about an orange cat in Jayapura who finds a door
-behind the salted-fish cupboard, written to be turned into an AI animation.
+The entry is one original office-life joke in a single sentence, under 200 characters, written the way a tired employee would tell it at the pantry between meetings.
 """
 
-ENTRY = "Seekor kucing oyen di Jayapura menemukan pintu kecil di balik lemari ikan asin; setiap malam pintu itu membawanya ke pasar terapung di atas awan, tempat para bintang membeli mimpi - sampai suatu malam, bintang terakhir memesan mimpi tentang rumah, dan si oyen sadar seluruh pasar itu adalah mimpinya sendiri yang menunggu untuk pulang."
+ENTRY = "The office plant has outlasted three managers and two restructures, and it's the only employee here with real job security."
 
 
 def main() -> None:
